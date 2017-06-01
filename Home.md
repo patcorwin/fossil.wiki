@@ -15,8 +15,9 @@ Find, or create `userSetup.py` and add the following lines:
     from pymel.core import mel
     mel.evalDeferred('python "import motiga.tool.animDagMenu"')
 
-
 ## Tutorials
+
+[Creating a Basic Biped](Creating-a-Basic-Biped)
 
 ## How To's
 
