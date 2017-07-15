@@ -17,6 +17,13 @@ Open Maya, the script editor and run the following code in a Python tab:
 
 This will print out all the places you can place scripts.  Many of them contain core library files and are probably a bad idea to add to (because you'll forget where it is) but one should be in your Documents folder if you are on Windows.
 
+### Usage
+To open the GUI to create a rig, open the script editor and, in a Python tab, run:
+
+    import motiga.tool.fossil.main
+    motiga.tool.fossil.main.RigTool()
+
+
 ### IK/FK and Space switching Right Click Menu
 
 Find, or create `userSetup.py`.  To find it, open Maya, the script editor, and enter the following code in a Python tab:
