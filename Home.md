@@ -20,8 +20,8 @@ This will print out all the places you can place scripts.  Many of them contain 
 ### Usage
 To open the GUI to create a rig, open the script editor and, in a Python tab, run:
 
-    import motiga.tool.fossil.main
-    motiga.tool.fossil.main.RigTool()
+    import pdil.tool.fossil.main
+    pdil.tool.fossil.main.RigTool()
 
 
 ### IK/FK and Space switching Right Click Menu
@@ -39,7 +39,7 @@ If you get an error ending with `# ImportError: No module named userSetup # ` yo
 Now you can edit it and add the following lines:
 
     from pymel.core import mel
-    mel.evalDeferred('python "import motiga.tool.animDagMenu"')
+    mel.evalDeferred('python "import pdil.tool.animDagMenu"')
 
 Restart Maya, open a rig, and right click a rig controller.  You should now see options for ik/fk and spaces if applicable.
 
