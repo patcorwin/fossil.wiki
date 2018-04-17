@@ -1,7 +1,7 @@
 In the script editor, in a Python tab, run the following code to open the fossil rig tool
 
-    import motiga.tool.fossil.main
-    motiga.tool.fossil.main.RigTool()
+    import pdil.tool.fossil.main
+    pdil.tool.fossil.main.RigTool()
 
 1. Go to the `Start` tab, and hit the **Start** button.  This will place a basic biped setup in the scene
 
