@@ -29,7 +29,7 @@ To open the GUI to create a rig, open the script editor and, in a Python tab, ru
 Find, or create `userSetup.py`.  To find it, open Maya, the script editor, and enter the following code in a Python tab:
 
     import userSetup
-    print userSetup.py
+    print( userSetup )
 
 If you get an error ending with `# ImportError: No module named userSetup # ` you need to make a text file.  If you are on Windows, this can be tricky because, depending on your settings, you'll create `usersetup.py.txt` and it won't work.  If that happens, you can use the command line to create a file
 1. Hold `shift` as you right click an empty part of the folder
