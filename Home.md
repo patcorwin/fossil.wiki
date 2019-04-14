@@ -4,9 +4,7 @@ Fossil aims to be an easy to use rigging an animation toolset.
 
 ## Installation
 
-* Download, unzip and put the "motiga" folder in one of your Maya script folders (see below if you need help finding a directory).
-
-* Get Qt.py from here https://github.com/mottosso/Qt.py/blob/master/Qt.py Place it in a scripts folder (adjacent to the motiga folder is fine). This beautiful file makes supporting Maya's change to PySide2 in 2017 painless.
+* Download, unzip and put the "fossil" folder in one of your Maya script folders (see below if you need help finding a directory).
 
 ### Finding A Valid Python Scripts Directory
 
